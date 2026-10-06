@@ -3,7 +3,16 @@
 Taken from another Tech with Tim tutorial: [Build Your Own Agentic Harness in Python - Full Tutorial](https://www.youtube.com/watch?v=H5o1P8RMiMw)
 
 
+## Project notes
+
+An LLM just takes in text (context, prompt, schemas) and returns text.
+
+An Agentic Harness is all of the pieces that we build around the LLM that allow it to act like an agent and complete tasks.
+
+
 ## Project setup
+
+### Project directory
 
 Create and enter the project directory.
 
@@ -23,9 +32,9 @@ Initialized project `src` at `/Users/d0rk/Development/blitterated/local_ai_on_ap
 ```
 
 Do a quick add and commit with git.
-t
 
-## Clean up and rearrange project files
+
+### Clean up and rearrange project files
 
 Remove redundant `src` folders.
 
@@ -62,7 +71,7 @@ git mv src/src src/agent_harness
 ```
 
 
-## Set up project dependencies
+### Set up project dependencies
 
 ```sh
 uv add mcp openai pydantic
@@ -104,4 +113,25 @@ Installed 32 packages in 49ms
  + typing-extensions=4.16.0
  + typing-inspection=0.4.4
  + uvicorn=0.54.0
+```
+
+
+## Prepare test files
+
+```sh
+mkdir src/agent_harness
+```
+
+```sh
+cat <<-EOF > blit.txt
+	My name is blitterated.
+EOF
+```
+
+```sh
+cat <<-EOF > foo.txt
+	bar
+	baz
+	qux
+EOF
 ```
