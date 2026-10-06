@@ -48,18 +48,17 @@ We want to move from this:
 .
 ├── .gitignore
 ├── .python-version
-├── agent_harness
-│   └── __init__.py
 ├── pyproject.toml
-└── README.md
+├── README.md
+└── src
+    └── agent_harness
+        └── __init__.py
 ```
 
 ...with this:
 
 ```sh
-git mv src/src/__init__.py src/__init__.py
-rm -rf src/src
-git mv src agent_harness
+git mv src/src src/agent_harness
 ```
 
 
