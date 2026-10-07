@@ -113,3 +113,51 @@ Traceback (most recent call last):
     kev_list = self._selector.control(None, max_ev, timeout)
 KeyboardInterrupt
 ```
+
+Here's the contents of the generated file.
+
+```sh
+bat python_main_summary.txt
+```
+
+```text
+─────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+     │ File: python_main_summary.txt
+     │ Size: 1.6 KB
+─────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   1 │ Summary: Python's __main__ Module
+   2 │
+   3 │ The article "____main____ — Top-level code environment" from Python 3.14.8 documentation explains the importance and usage of the
+     │  special name __main__ in Python.
+   4 │
+   5 │ Key Concepts:
+   6 │
+   7 │ 1. Dual Purpose of __main__
+   8 │    - The name of the top-level environment of a program
+   9 │    - The name of __main__.py files in Python packages
+  10 │    - Both are related to how users interact with modules
+  11 │
+  12 │ 2. How __name__ Works
+  13 │    - When a Python module or package is imported, __name__ is set to the module's name
+  14 │    - When a module is executed in the top-level code environment, __name__ is set to '__main__'
+  15 │    - This allows modules to check if they're running as the main program or being imported
+  16 │
+  17 │ 3. The Top-Level Code Environment
+  18 │    - Where top-level code is first run
+  19 │    - Can be an interactive prompt, a file argument (-m argument, standard input, or -c argument)
+  20 │    - Acts as an entry point to the application
+  21 │
+  22 │ 4. Idiomatic Usage
+  23 │    - The common pattern: if __name__ == '__main__':
+  24 │    - Code within this block only runs when the module is executed directly, not when imported
+  25 │    - Useful for modules with script-only code (command-line arguments, standard input, etc.)
+  26 │
+  27 │ 5. Best Practices
+  28 │    - Encapsulate primary behavior in a main() function
+  29 │    - Keep the __main__ block minimal (just call main())
+  30 │    - This prevents global variable pollution and maintains code clarity
+  31 │    - The main() function approach keeps functions isolated and importable
+  32 │
+  33 │ This mechanism is fundamental to Python's module system and is essential for writing clean, reusable, and testable code.
+─────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+```
